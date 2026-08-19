@@ -175,12 +175,44 @@ button {
   line-height: 0.76;
   white-space: nowrap;
   transform: translateX(-50%);
+  margin: 0;
 }
 
 .hero-brand span {
   margin-left: 0;
   font-size: 1em;
   letter-spacing: -0.09em;
+}
+
+.hero-message {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 42px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: min(92%, 640px);
+  padding: 10px 10px 10px 16px;
+  border: 1px solid rgba(241, 240, 236, 0.32);
+  background: rgba(17, 17, 17, 0.28);
+  backdrop-filter: blur(10px);
+  transform: translateX(-50%);
+}
+
+.hero-value {
+  flex: 1;
+  margin: 0;
+  color: var(--paper);
+  font-size: clamp(12px, 1.2vw, 15px);
+  line-height: 1.35;
+}
+
+.button--hero {
+  flex: 0 0 auto;
+  border-color: var(--paper);
+  background: var(--paper);
+  color: var(--ink);
 }
 
 .eyebrow {
@@ -670,6 +702,20 @@ h2 {
   .hero-brand {
     top: 42px;
     font-size: clamp(42px, 12vw, 82px);
+  }
+
+  .hero-message {
+    bottom: 28px;
+    display: block;
+    padding: 14px;
+  }
+
+  .hero-value {
+    margin-bottom: 12px;
+  }
+
+  .button--hero {
+    width: 100%;
   }
 
   .edit-section,
