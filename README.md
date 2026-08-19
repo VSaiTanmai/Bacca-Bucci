@@ -1,28 +1,37 @@
-# Bacca Bucci — campaign homepage layout
+# Bacca Bucci campaign site
 
-A static homepage layout for the Part 2 premium-home-page assessment concept.
+A responsive, campaign-led footwear storefront built with semantic HTML, modern CSS, and lightweight JavaScript.
 
-## Included
+## Features
 
-- Autoplay-muted, looping Bacca Bucci brand film in the opening hero with no YouTube controls or play button.
-- Ten selected shoes from the official Bacca Bucci bestseller collection, using official Shopify CDN product photography and individual product links.
-- Embedded mini commercial near the bottom of the page.
-- Responsive layout, reduced-motion support, hover states, and link-ready footer.
+- Full-screen, autoplaying brand film with a local MP4 source
+- Twelve-product editorial grid using official Bacca Bucci photography
+- Responsive navigation and layouts for desktop, tablet, and mobile
+- Accessible labels, reduced-motion support, and keyboard-friendly links
+- Lightweight reveal and hover interactions without framework dependencies
+- Looping EVOLVE commercial and structured footer navigation
 
-## Preview
+## Project structure
 
-From this folder, run:
+```text
+.
+├── index.html
+├── styles.css
+├── script.js
+└── assets
+    ├── media
+    ├── products
+    └── product-data.json
+```
+
+## Run locally
 
 ```sh
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Open [http://localhost:8080](http://localhost:8080) in a browser.
 
-## Current media
+## Technology
 
-- Opening video: `1LNGEKZsdX0`
-- Mini commercial: `I3Ep9ImHPII`
-- Product source: `baccabucci.com/collections/bacca-bucci-best-seller-collection`
-
-Footer social, support, policy, and any final campaign links can be swapped in the anchors in `index.html`.
+The site uses plain HTML, CSS, and JavaScript. No build step or package installation is required.

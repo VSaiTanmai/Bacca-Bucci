@@ -1,6 +1,5 @@
 {
   "source": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection/products.json?limit=250",
-  "fetchedWith": "Scrapling 0.4.14",
   "products": [
     {
       "position": 1,
@@ -114,7 +113,7 @@
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-axiom-all-day-comfort-performance-sneakers-4",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Next-Gen Comfort Technology: Equipped with a high-density rebounce insole that delivers long-lasting cushioning and energy return for running, walking, or all-day wear. Durable & Supportive Upper: Crafted with single-stitched mesh upper and TPU overlays , ensuring breathable comfort with added support and structure . Lightweight Cushion Midsole: Built with premium EVA midsole , offering impact absorption, stability, and reduced fatigue during extended wear . All-Terrain Grip: T PR outsole with diamond traction pattern provides excellent grip, slip resistance, and durability across urban and outdoor surfaces . Stylish & Versatile Design: Available in 6 bold colorways (Navy-Red, Black-Grey, Ice Blue-Yellow, Aqua-Orange, White-Orange, White-Teal), making them perfect for gym, travel, or daily athleisure styling .",
+      "description": "Next-Gen Comfort Technology: Equipped with a high-density rebounce insole that delivers long-lasting cushioning and energy return for running, walking, or all-day wear. Durable & Supportive Upper: Crafted with single-stitched mesh upper and TPU overlays, ensuring breathable comfort with added support and structure. Lightweight Cushion Midsole: Built with premium EVA midsole, offering impact absorption, stability, and reduced fatigue during extended wear. All-Terrain Grip: T PR outsole with diamond traction pattern provides excellent grip, slip resistance, and durability across urban and outdoor surfaces. Stylish & Versatile Design: Available in 6 bold colorways (Navy-Red, Black-Grey, Ice Blue-Yellow, Aqua-Orange, White-Orange, White-Teal), making them perfect for gym, travel, or daily athleisure styling.",
       "images": [
         {
           "path": "./assets/products/axiom/01.png",
@@ -146,7 +145,7 @@
       "compareAtPrice": "4499.00",
       "url": "https://baccabucci.com/products/bacca-bucci-trekzon-trekking-trail-running-shoes-with-allterrax-grip-outsole-1",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "AllTerraX\u2122 Advanced Traction Outsole: The newly engineered outsole mold features multi-directional deep lugs and spike-inspired grooves that deliver exceptional ground grip and braking control on rocky, wet, and uneven surfaces \u2014 designed to conquer both mountain trails and city runs . Protective Shell & Reinforced Upper: H ybrid upper made with abrasion-resistant woven mesh and fused TPU overlays for superior durability. The toe guard and heel cup offer added impact protection during descents or rough hikes . Trail-Tuned Cushioning System: T he dual-density EVA midsole with extended side-wall sculpting provides stability and shock absorption. Ideal for long-distance treks, trail runs, and outdoor training, balancing responsiveness with comfort . Memory-Comfort Insole: F itted with Bacca Bucci\u2019s signature Memory S-Foam insole that molds to your foot shape\u2014reducing fatigue and providing plush underfoot support during long hours of wear . #BePro Outdoor Performance Design: I nspired by pro-grade trail shoes, TrekZON comes in four high-impact colorways\u2014Carbon Black/Grey, Army Green, Arctic White, and Navy Blue \u2014blending rugged aesthetics with a futuristic performance silhouette. Finished with pull loops and anti-slip laces for easy wearability .",
+      "description": "AllTerraX™ Advanced Traction Outsole: The newly engineered outsole mold features multi-directional deep lugs and spike-inspired grooves that deliver exceptional ground grip and braking control on rocky, wet, and uneven surfaces — designed to conquer both mountain trails and city runs. Protective Shell & Reinforced Upper: Hybrid upper made with abrasion-resistant woven mesh and fused TPU overlays for superior durability. The toe guard and heel cup offer added impact protection during descents or rough hikes. Trail-Tuned Cushioning System: The dual-density EVA midsole with extended side-wall sculpting provides stability and shock absorption. Ideal for long-distance treks, trail runs, and outdoor training, balancing responsiveness with comfort. Memory-Comfort Insole: Fitted with Bacca Bucci’s signature Memory S-Foam insole that molds to your foot shape—reducing fatigue and providing plush underfoot support during long hours of wear. #BePro Outdoor Performance Design: Inspired by pro-grade trail shoes, TrekZON comes in four high-impact colorways—Carbon Black/Grey, Army Green, Arctic White, and Navy Blue —blending rugged aesthetics with a futuristic performance silhouette. Finished with pull loops and anti-slip laces for easy wearability.",
       "images": [
         {
           "path": "./assets/products/trekzon/01.png",
@@ -187,13 +186,55 @@
     },
     {
       "position": 5,
+      "title": "Zest",
+      "handle": "zest-gum-sole-street-sneakers",
+      "price": "1599.00",
+      "compareAtPrice": "2999.00",
+      "url": "https://baccabucci.com/products/zest-gum-sole-street-sneakers",
+      "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
+      "description": "Bold Low-Top Silhouette: Zest comes in a clean low-top sneaker shape with a rounded toe and sleek court-inspired profile. The upper lines are smooth and minimal, giving it a sharp everyday streetwear look without feeling bulky. Suede-Look Finish: The upper has a soft suede-like visual texture with a matte finish that adds depth and richness to the color. The tonal panel construction keeps the design premium, modern, and easy to style. Secure Lace-Up Fit: It features flat contrast laces with a central lace loop for a neat locked-in look through the vamp. The lace-up construction, combined with the structured eyestay, gives the shoe a classic secure-fit sneaker feel. Padded Comfort Build: The collar and tongue appear visibly padded, which adds comfort around the ankle and top of the foot. The heel section also looks structured, helping the shoe hold its shape better during daily wear. Gum Grip Outsole: The outsole has a full gum finish that adds strong visual contrast and a sporty lifestyle edge. The bottom pattern shows a dense hexagonal tread layout, designed to offer surface grip and a stable underfoot feel for everyday movement.",
+      "images": [
+        {
+          "path": "./assets/products/zest/01.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/IMG_0131.jpg?v=1776856838",
+          "bytes": 44878
+        },
+        {
+          "path": "./assets/products/zest/02.png",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/02-copy-0_9dafad24-5e38-47e9-bf53-fc7a1b392d23.png?v=1777627125",
+          "bytes": 765859
+        },
+        {
+          "path": "./assets/products/zest/03.png",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/03-copy-0_b8990937-0d6e-45bc-8b72-919ab19848bc.png?v=1777627123",
+          "bytes": 761350
+        },
+        {
+          "path": "./assets/products/zest/04.png",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/04-copy-0_2ebfa466-3a4c-44c5-acd4-5f8d49191dca.png?v=1777627123",
+          "bytes": 724877
+        },
+        {
+          "path": "./assets/products/zest/05.png",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/01-copy-0_b0de9304-8c7d-44b1-a3cd-46c0979c7cd3.png?v=1777627123",
+          "bytes": 694276
+        },
+        {
+          "path": "./assets/products/zest/06.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/IMG_0138-Copy.jpg?v=1776856838",
+          "bytes": 104659
+        }
+      ]
+    },
+    {
+      "position": 6,
       "title": "Hypercore",
       "handle": "hypercore",
       "price": "2499.00",
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/hypercore",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Engineered Mesh Upper: Textured breathable mesh base with layered synthetic overlays. Structured side panels enhance shape retention and visual strength . Reinforced Toe & Heel: A protective toe wrap visibly guards against abrasion. The sculpted heel counter area supports a locked-in feel . Performance Lace System: Sturdy eyelet panel with flat laces for secure lockdown. Heel and tongue pull-tabs enable quick wear transitions . Sculpted Cushion Platform: Thick multi-layered midsole with carved detailing. The wide base design enhances visual stability and impact absorption. Rugged Grip Outsole: Aggressive multi-directional lug pattern for traction-focused movement. Deep grooves indicate grip suitability for varied surfaces.",
+      "description": "Engineered Mesh Upper: Textured breathable mesh base with layered synthetic overlays. Structured side panels enhance shape retention and visual strength. Reinforced Toe & Heel: A protective toe wrap visibly guards against abrasion. The sculpted heel counter area supports a locked-in feel. Performance Lace System: Sturdy eyelet panel with flat laces for secure lockdown. Heel and tongue pull-tabs enable quick wear transitions. Sculpted Cushion Platform: Thick multi-layered midsole with carved detailing. The wide base design enhances visual stability and impact absorption. Rugged Grip Outsole: Aggressive multi-directional lug pattern for traction-focused movement. Deep grooves indicate grip suitability for varied surfaces.",
       "images": [
         {
           "path": "./assets/products/hypercore/01.png",
@@ -238,14 +279,14 @@
       ]
     },
     {
-      "position": 6,
+      "position": 7,
       "title": "Matrix",
       "handle": "bacca-bucci-matrix-men-s-court-style-sneakers",
       "price": "1499.00",
       "compareAtPrice": "2999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-matrix-men-s-court-style-sneakers",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": ".embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; } Court-inspired low-top silhouette : C lean, structured panels with a low-cut profile deliver an easy everyday fit that looks sharp with jeans, cargos, or joggers\u2014effortless styling . Textured ribbed toe guard for a tougher front: T he ribbed bumper detail at the toe adds a more rugged, street-ready character while helping the front look fresher for longer during daily wear . Perforated panels for a classic sneaker feel: P erforations on the toe box and side panels create that authentic court sneaker vibe and support a more breathable feel in regular use . Chunky cupsole for stable, confident stance: T he thick cupsole with defined sidewall detailing gives a grounded look and a more stable platform\u2014ideal for long city days and frequent wear . Bold color-blocking with clear brand signature: C ontrast overlays, a standout tongue label, and subtle side branding deliver a premium, masculine finish that upgrades a basic outfit instantly .",
+      "description": "Court-inspired low-top silhouette: Clean, structured panels with a low-cut profile deliver an easy everyday fit that looks sharp with jeans, cargos, or joggers—effortless styling. Textured ribbed toe guard for a tougher front: The ribbed bumper detail at the toe adds a more rugged, street-ready character while helping the front look fresher for longer during daily wear. Perforated panels for a classic sneaker feel: Perforations on the toe box and side panels create that authentic court sneaker vibe and support a more breathable feel in regular use. Chunky cupsole for stable, confident stance: The thick cupsole with defined sidewall detailing gives a grounded look and a more stable platform—ideal for long city days and frequent wear. Bold color-blocking with clear brand signature: Contrast overlays, a standout tongue label, and subtle side branding deliver a premium, masculine finish that upgrades a basic outfit instantly.",
       "images": [
         {
           "path": "./assets/products/matrix/01.png",
@@ -290,14 +331,14 @@
       ]
     },
     {
-      "position": 7,
+      "position": 8,
       "title": "IKATRON",
       "handle": "bacca-bucci-ikatron-mens-athleisure-sports-shoes-with-dual-density-sole-1",
       "price": "2199.00",
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-ikatron-mens-athleisure-sports-shoes-with-dual-density-sole-1",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Ergo-Crafted Sole for Impact & Energy: T he Ikatron features a thick dual-density sole with a cushioned white midsole and contrasting color outsole (lime green/black). Designed for impact absorption and energy return, it makes long workouts and walks feel effortless. 100% Knit Upper with Precision Patterns: The breathable knit-patterned upper isn\u2019t just stylish\u2014it enhances airflow, hugs your foot snugly, and flexes naturally with every step. Bonus: the abstract Ikat-inspired pattern gives it a dynamic, edgy vibe. All-Terrain Zoned Grip: Whether you're on treadmill tracks or city streets, the high-grade EVA + rubber outsole ensures multi-directional traction and control, with special zoning for lateral stability and durability. Comfort at Every Curve: Equipped with a 5.5mm soft foam insole and padded collar, these shoes offer plush underfoot comfort and supportive ankle cushioning\u2014perfect for daily wear, gym training, or weekend runs. Versatile Performer, Minimalist Aesthetic: With clean lines, sharp accents, and Bacca Bucci branding on the tongue and heel tab, Ikatron blends performance tech with lifestyle-ready looks. From squats to streets, these kicks adapt to your every move.",
+      "description": "Ergo-Crafted Sole for Impact & Energy: The Ikatron features a thick dual-density sole with a cushioned white midsole and contrasting color outsole (lime green/black). Designed for impact absorption and energy return, it makes long workouts and walks feel effortless. 100% Knit Upper with Precision Patterns: The breathable knit-patterned upper isn’t just stylish—it enhances airflow, hugs your foot snugly, and flexes naturally with every step. Bonus: the abstract Ikat-inspired pattern gives it a dynamic, edgy vibe. All-Terrain Zoned Grip: Whether you're on treadmill tracks or city streets, the high-grade EVA + rubber outsole ensures multi-directional traction and control, with special zoning for lateral stability and durability. Comfort at Every Curve: Equipped with a 5.5mm soft foam insole and padded collar, these shoes offer plush underfoot comfort and supportive ankle cushioning—perfect for daily wear, gym training, or weekend runs. Versatile Performer, Minimalist Aesthetic: With clean lines, sharp accents, and Bacca Bucci branding on the tongue and heel tab, Ikatron blends performance tech with lifestyle-ready looks. From squats to streets, these kicks adapt to your every move.",
       "images": [
         {
           "path": "./assets/products/ikatron/01.png",
@@ -337,14 +378,14 @@
       ]
     },
     {
-      "position": 8,
+      "position": 9,
       "title": "SPEED PRO",
       "handle": "bacca-bucci-speed-pro-athleisure-running-shoes-2",
       "price": "1999.00",
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-speed-pro-athleisure-running-shoes-2",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Optimized for Performance : These shoes blend form and function with high-density EVA outsoles that absorb impact and return energy with every step, designed to support rigorous routines across running, training, and sports. Enhanced Comfort with Ortholite Insoles : Featuring a co-branded Ortholite insole, these shoes integrate recycled foam footbeds that offer all-day comfort, moisture management, and superior cushioning for extended wear. Breathable and Durable Design : The shoes have a breathable upper, allowing airflow during intense workouts, while the intricate weaving pattern enhances durability without adding weight, perfect for athletes who demand longevity in their gear. Multi-Activity Ready : Versatile by design, these shoes provide balanced support, whether for a morning jog, a high-intensity training session, or sports activities. They adapt seamlessly to varied athletic needs, offering stability and agility across different terrains. Stylish Yet Functional Aesthetic : The sleek design incorporates vibrant accents, bringing together athletic energy and a modern look, making these shoes equally suited for casual outings as they are for intense workouts.",
+      "description": "Optimized for Performance: These shoes blend form and function with high-density EVA outsoles that absorb impact and return energy with every step, designed to support rigorous routines across running, training, and sports. Enhanced Comfort with Ortholite Insoles: Featuring a co-branded Ortholite insole, these shoes integrate recycled foam footbeds that offer all-day comfort, moisture management, and superior cushioning for extended wear. Breathable and Durable Design: The shoes have a breathable upper, allowing airflow during intense workouts, while the intricate weaving pattern enhances durability without adding weight, perfect for athletes who demand longevity in their gear. Multi-Activity Ready: Versatile by design, these shoes provide balanced support, whether for a morning jog, a high-intensity training session, or sports activities. They adapt seamlessly to varied athletic needs, offering stability and agility across different terrains. Stylish Yet Functional Aesthetic: The sleek design incorporates vibrant accents, bringing together athletic energy and a modern look, making these shoes equally suited for casual outings as they are for intense workouts.",
       "images": [
         {
           "path": "./assets/products/speed-pro/01.png",
@@ -394,14 +435,14 @@
       ]
     },
     {
-      "position": 9,
+      "position": 10,
       "title": "BALANCE",
       "handle": "bacca-bucci-balance-ultra-light-rebound-sports-sneakers-2",
       "price": "2399.00",
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-balance-ultra-light-rebound-sports-sneakers-2",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Ultra-Light Jacquard Performance Upper: Crafted using a full jacquard woven mesh upper that delivers superior breathability, flexibility, and structure. The foot stays cool and supported during running, training, or long hours of daily wear . High-Energy Rebound Midsole With Aeroflow Holes: The Signature BALANCE sole design features engineered holes inside the midsole that improve energy return, shock absorption, and overall bounce, giving every step a spring-like, cushioned lift. Heavy-Duty EVA + Rubber Outsole for Daily Use: A dual-material outsole using EVA for feather-light cushioning and rubber for durability ensures incredible grip, stability, and long life, perfect for both indoor and outdoor terrains. Plush, Soft Insole for 10-Hour Wearability: Equipped with a soft, comfortable, high-recovery insole that adapts to your foot shape and keeps your feet relaxed. Designed for long shifts, travel days, or daily commuting without fatigue. Everyday Versatility Meets Sport DNA: A sneaker built to be your daily workhorse, great for running, brisk walks, gym sessions, travel, office use, or all-day casual wear. Lightweight, supportive, and stylish in every colorway.",
+      "description": "Ultra-Light Jacquard Performance Upper: Crafted using a full jacquard woven mesh upper that delivers superior breathability, flexibility, and structure. The foot stays cool and supported during running, training, or long hours of daily wear. High-Energy Rebound Midsole With Aeroflow Holes: The Signature BALANCE sole design features engineered holes inside the midsole that improve energy return, shock absorption, and overall bounce, giving every step a spring-like, cushioned lift. Heavy-Duty EVA + Rubber Outsole for Daily Use: A dual-material outsole using EVA for feather-light cushioning and rubber for durability ensures incredible grip, stability, and long life, perfect for both indoor and outdoor terrains. Plush, Soft Insole for 10-Hour Wearability: Equipped with a soft, comfortable, high-recovery insole that adapts to your foot shape and keeps your feet relaxed. Designed for long shifts, travel days, or daily commuting without fatigue. Everyday Versatility Meets Sport DNA: A sneaker built to be your daily workhorse, great for running, brisk walks, gym sessions, travel, office use, or all-day casual wear. Lightweight, supportive, and stylish in every colorway.",
       "images": [
         {
           "path": "./assets/products/balance/01.png",
@@ -441,14 +482,14 @@
       ]
     },
     {
-      "position": 10,
+      "position": 11,
       "title": "Spectra",
       "handle": "bacca-bucci-spectra-mens-sneakers-2",
       "price": "1299.00",
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-spectra-mens-sneakers-2",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": ".embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; } Futuristic Flair : Step into the future with the Spectra sneakers! These kicks boast a rad upper design with open-holed mesh and curvy synthetic overlays that scream high-performance and high-style. Perfect for Gen Z trailblazers who love a bit of techy pizzazz! Bounce Like a Boss: With Memory Stride Insocks, your feet get the VIP treatment. Experience cloud-like bounce-back and cushy vibes all day, every day. Plus, the midsole and heel cushioning mean you can jump, run, and dance without a care in the world. Sole-Mate for Life : The TPR EVA outsole isn't just tough; it's your new best friend for grip and durability. Whether you're hitting the streets or the gym, these soles keep you steady and stylish, no sweat. Snug & Chic : Slide into luxury with the genuine suede leather tongue, complete with Bacca Bucci's snazzy embroidered branding. The TPU heel cage keeps things snug and comfy, so your feet feel like royalty, no matter where you roam. Style Chameleon : The Spectra sneakers are your go-to for any outfit, any occasion. Dress them up, dress them down\u2014these bad boys fit right in. From chill hangouts to spontaneous adventures, your style game just leveled up big time.",
+      "description": "Futuristic Flair: Step into the future with the Spectra sneakers! These kicks boast a rad upper design with open-holed mesh and curvy synthetic overlays that scream high-performance and high-style. Perfect for Gen Z trailblazers who love a bit of techy pizzazz! Bounce Like a Boss: With Memory Stride Insocks, your feet get the VIP treatment. Experience cloud-like bounce-back and cushy vibes all day, every day. Plus, the midsole and heel cushioning mean you can jump, run, and dance without a care in the world. Sole-Mate for Life: The TPR EVA outsole isn't just tough; it's your new best friend for grip and durability. Whether you're hitting the streets or the gym, these soles keep you steady and stylish, no sweat. Snug & Chic: Slide into luxury with the genuine suede leather tongue, complete with Bacca Bucci's snazzy embroidered branding. The TPU heel cage keeps things snug and comfy, so your feet feel like royalty, no matter where you roam. Style Chameleon: The Spectra sneakers are your go-to for any outfit, any occasion. Dress them up, dress them down—these bad boys fit right in. From chill hangouts to spontaneous adventures, your style game just leveled up big time.",
       "images": [
         {
           "path": "./assets/products/spectra/01.png",
@@ -493,48 +534,6 @@
       ]
     },
     {
-      "position": 11,
-      "title": "Zest",
-      "handle": "zest-gum-sole-street-sneakers",
-      "price": "1599.00",
-      "compareAtPrice": "2999.00",
-      "url": "https://baccabucci.com/products/zest-gum-sole-street-sneakers",
-      "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": "Bold Low-Top Silhouette: Zest comes in a clean low-top sneaker shape with a rounded toe and sleek court-inspired profile. The upper lines are smooth and minimal, giving it a sharp everyday streetwear look without feeling bulky. Suede-Look Finish: The upper has a soft suede-like visual texture with a matte finish that adds depth and richness to the color. The tonal panel construction keeps the design premium, modern, and easy to style. Secure Lace-Up Fit: It features flat contrast laces with a central lace loop for a neat locked-in look through the vamp. The lace-up construction, combined with the structured eyestay, gives the shoe a classic secure-fit sneaker feel. Padded Comfort Build: The collar and tongue appear visibly padded, which adds comfort around the ankle and top of the foot. The heel section also looks structured, helping the shoe hold its shape better during daily wear. Gum Grip Outsole: The outsole has a full gum finish that adds strong visual contrast and a sporty lifestyle edge. The bottom pattern shows a dense hexagonal tread layout, designed to offer surface grip and a stable underfoot feel for everyday movement.",
-      "images": [
-        {
-          "path": "./assets/products/zest/01.jpg",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/IMG_0131.jpg?v=1776856838",
-          "bytes": 44878
-        },
-        {
-          "path": "./assets/products/zest/02.png",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/02-copy-0_9dafad24-5e38-47e9-bf53-fc7a1b392d23.png?v=1777627125",
-          "bytes": 765859
-        },
-        {
-          "path": "./assets/products/zest/03.png",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/03-copy-0_b8990937-0d6e-45bc-8b72-919ab19848bc.png?v=1777627123",
-          "bytes": 761350
-        },
-        {
-          "path": "./assets/products/zest/04.png",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/04-copy-0_2ebfa466-3a4c-44c5-acd4-5f8d49191dca.png?v=1777627123",
-          "bytes": 724877
-        },
-        {
-          "path": "./assets/products/zest/05.png",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/01-copy-0_b0de9304-8c7d-44b1-a3cd-46c0979c7cd3.png?v=1777627123",
-          "bytes": 694276
-        },
-        {
-          "path": "./assets/products/zest/06.jpg",
-          "source": "https://cdn.shopify.com/s/files/1/0279/5133/3450/files/IMG_0138-Copy.jpg?v=1776856838",
-          "bytes": 104659
-        }
-      ]
-    },
-    {
       "position": 12,
       "title": "TORQUE",
       "handle": "bacca-bucci-torque-rugged-edge-activewear-sneaks-2",
@@ -542,7 +541,7 @@
       "compareAtPrice": "4999.00",
       "url": "https://baccabucci.com/products/bacca-bucci-torque-rugged-edge-activewear-sneaks-2",
       "collectionUrl": "https://baccabucci.com/collections/bacca-bucci-best-seller-collection",
-      "description": ".embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; } .embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; } Airy Vibes, Peak Performance : These Bacca Bucci Torque kicks are built with a super-flexy, breathable mesh that keeps your feet fresh all day long\u2014whether you\u2019re chasing goals or just running errands. Bacca Bucci X Ortholite: T hese insocks aren\u2019t just comfy\u2014they\u2019re a game-changer. Made from recycled materials, the Bacca Bucci X Ortholite insocks keep your feet cushioned and supported, giving you that \u2018walking on clouds\u2019 feel all day long. Sustainability never felt so good! Crafted to Conquer: With rugged paneling and visible stitching, these sneakers don\u2019t just look tough\u2014they\u2019re like the sneaker version of a Swiss army knife, blending style with serious support to keep you locked in. Comfy AF (Ankle Friendly): Y our ankles deserve some TLC! The cushioned collar hugs your heels with a cozy grip, making these Torque sneakers feel like pillows for your feet, even when you\u2019re breaking a sweat. Color Pop That Drops Jaws: Bold, bright accents around the sole and heel make these sneakers the life of any outfit party. Get ready to make heads turn with Bacca Bucci\u2019s poppin' color game.",
+      "description": "Airy Vibes, Peak Performance: These Bacca Bucci Torque kicks are built with a super-flexy, breathable mesh that keeps your feet fresh all day long—whether you’re chasing goals or just running errands. Bacca Bucci X Ortholite: These insocks aren’t just comfy—they’re a game-changer. Made from recycled materials, the Bacca Bucci X Ortholite insocks keep your feet cushioned and supported, giving you that ‘walking on clouds’ feel all day long. Sustainability never felt so good! Crafted to Conquer: With rugged paneling and visible stitching, these sneakers don’t just look tough—they’re like the sneaker version of a Swiss army knife, blending style with serious support to keep you locked in. Comfy AF (Ankle Friendly): Your ankles deserve some TLC! The cushioned collar hugs your heels with a cozy grip, making these Torque sneakers feel like pillows for your feet, even when you’re breaking a sweat. Color Pop That Drops Jaws: Bold, bright accents around the sole and heel make these sneakers the life of any outfit party. Get ready to make heads turn with Bacca Bucci’s poppin' color game.",
       "images": [
         {
           "path": "./assets/products/torque/01.png",
